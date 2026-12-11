@@ -10,7 +10,7 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "io.github.anonymous7367"
 
 patches {
     // TODO: Update this section with your project details.
