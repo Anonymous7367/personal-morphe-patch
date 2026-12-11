@@ -3,6 +3,8 @@ package app.morphe.patches.all.misc.screenshot
 // NOTE: imports/DSL names follow the ReVanced-style patcher API that Morphe is
 // based on. If your Morphe version renames anything (bytecodePatch, classDefs,
 // mutableClassDefBy, addInstruction, removeInstruction), adjust the imports.
+import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
+import app.morphe.patcher.extensions.InstructionExtensions.removeInstruction
 import app.morphe.patcher.patch.bytecodePatch
 import com.android.tools.smali.dexlib2.Opcode
 import com.android.tools.smali.dexlib2.iface.ClassDef
