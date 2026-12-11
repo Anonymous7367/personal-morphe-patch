@@ -17,7 +17,7 @@ patches {
     about {
         name = "Anonymous' Patches"
         description = "Patches for apps I like"
-        source = "git@github.com:abinymoud7367/personal-morphe-patches.git"
+        source = "https://github.com/Anonymous7367/personal-morphe-patch"
         author = "anonymous7367"
         contact = "na"
         website = "na"
