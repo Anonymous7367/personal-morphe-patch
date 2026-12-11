@@ -93,3 +93,4 @@ val allowScreenshotsPatch = bytecodePatch(
         }
     }
 }
+// Universal patch: allows screenshots
