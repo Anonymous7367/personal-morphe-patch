@@ -15,10 +15,10 @@ group = "io.github.anonymous7367"
 patches {
     // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
+        name = "Anonymous' Patches"
         description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        source = "git@github.com:abinymoud7367/personal-morphe-patches.git"
+        author = "anonymous7367"
         contact = "na"
         website = "na"
         license = "GPLv3"
