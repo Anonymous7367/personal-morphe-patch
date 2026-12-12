@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0** (`main`) · **2 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -18,4 +18,4 @@
 
 | Patch | Details |
 |---|---|
-| **Allow screenshots** | Removes FLAG_SECURE and Android 14+ screenshot detection from any app. |
+| **Allow screenshots** | Removes FLAG_SECURE, screenshot detection and the hidden/black preview in Recents from any app. |
