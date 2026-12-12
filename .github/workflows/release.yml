@@ -56,7 +56,7 @@ jobs:
         if: steps.release.outputs.new_release_published != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :patches:clean :patches:buildAndroid --no-daemon
+        run: ./gradlew :patches:clean :patches:buildAndroid :patches:generatePatchesList --no-daemon
 
       - name: Upload Morphe patch bundle
         if: always() && steps.release.outputs.new_release_published != 'true'
