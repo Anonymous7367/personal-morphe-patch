@@ -13,7 +13,7 @@ object Constants {
         name = "Snapchat",
         packageName = "com.snapchat.android",
         apkFileType = ApkFileType.APKM,
-        appIconColor = 0xFFFFFC00.toInt(),
+        appIconColor = 0xFFFC00,
         targets = listOf(
             AppTarget(
                 version = null,
