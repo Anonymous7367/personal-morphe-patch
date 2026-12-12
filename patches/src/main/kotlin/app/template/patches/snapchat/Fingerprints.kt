@@ -27,7 +27,6 @@ object TypingNotificationFingerprint : Fingerprint(
 object TypingPresenceFingerprint : Fingerprint(
     definingClass = "Lcph0;",
     name = "r",
-    accessFlags = listOf(AccessFlags.PUBLIC),
     returnType = "V",
     parameters = listOf("Lns51;", "I"),
 )
