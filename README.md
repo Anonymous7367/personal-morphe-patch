@@ -4,7 +4,7 @@ Template repository for Morphe Patches.
 
 ## ❓ About
 
-Patches for apps I like.
+Universal patches plus experimental Snapchat location-coordinate override integration.
 
 <!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
 
