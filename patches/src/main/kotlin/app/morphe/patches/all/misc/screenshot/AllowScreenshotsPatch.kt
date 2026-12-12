@@ -126,3 +126,4 @@ val allowScreenshotsPatch = bytecodePatch(
         }
     }
 }
+// Also keeps Recents previews visible
