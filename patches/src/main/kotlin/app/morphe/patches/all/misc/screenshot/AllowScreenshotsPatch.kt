@@ -60,6 +60,7 @@ private fun Method.findHits(): List<Hit> {
 val allowScreenshotsPatch = bytecodePatch(
     name = "Allow screenshots",
     description = "Removes FLAG_SECURE and Android 14+ screenshot detection from any app.",
+    default = false,
 ) {
     // No compatibleWith(...) on purpose -> universal patch.
 
